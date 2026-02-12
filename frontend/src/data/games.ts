@@ -25,7 +25,7 @@ export const GAMES: GameInfo[] = [
     color: "#10b981",
     colorTo: "#059669",
     href: "/games/minesweeper",
-    status: "coming_soon",
+    status: "available",
     tags: ["Logic", "Single Player", "Probability", "Turn-based"],
     researchFocus:
       "Risk assessment under uncertainty, probability estimation, cautious vs. aggressive exploration strategies, and information-gathering behavior.",

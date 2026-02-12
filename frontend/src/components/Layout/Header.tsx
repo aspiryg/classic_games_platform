@@ -31,7 +31,7 @@ const Header: React.FC = () => {
                 Arcade Research Lab
               </div>
               <div className="text-gray-500 text-xs leading-none mt-0.5">
-                Queen's Economics Dept.
+                St. Lawrence College
               </div>
             </div>
           </Link>
